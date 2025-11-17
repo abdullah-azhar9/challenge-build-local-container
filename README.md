@@ -1,3 +1,3 @@
 # contained-python
 
-This is a simple Python/Flask 'Hello World' app created for workshop examples.
+This is a simple Python/Flask app created for the first challenge of the Cloud Engineering bootcamp. 
